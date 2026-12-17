@@ -1,0 +1,13 @@
+"universal_ok_button" = "OK";
+"universal_close_button" = "Tutup";
+"se_select_mosavi_title" = "Mosavi";
+"se_select_mosavi_send_to_chat" = "Hantar ke sembang";
+"se_select_chats_menu_select_from_contacts" = "Pilih daripada Kenalan";
+"se_select_chats_menu_select_group_chats" = "Pilih Sembang Kumpulan";
+"se_multi_files_forward_text_one_by_one" = "Satu demi Satu Ke Hadapan";
+"se_multi_files_forward_suffix_one_by_one" = "barang";
+"se_single_chat_forward_link" = "Pautan";
+"se_max_file_share_limit_ios" = "Maksimum fail %@ boleh dikongsi pada satu masa.";
+"img_video_too_large_title_ios" = "Saiz Fail Terlalu Besar";
+"img_video_too_large_content_ios" = "Fail imej atau video melebihi had saiz.";
+"se_plain_text_not_supported" = "Perkongsian teks biasa secara langsung tidak disokong.";

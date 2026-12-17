@@ -1,0 +1,12 @@
+/* 
+  InfoPlist.strings
+  MOSS
+*/
+
+"NSCameraUsageDescription"="Allows you to take photos and videos to share in posts and chats, and to use your camera in video calls.";
+
+"NSPhotoLibraryUsageDescription"="Allows you to choose photos and videos from your library to share in posts and chats.";
+
+"NSPhotoLibraryAddUsageDescription"="Allows you to save photos and videos to your photo library.";
+
+"NSMicrophoneUsageDescription"="Allows you to record audio for videos and to talk in voice and video calls.";

@@ -1,0 +1,13 @@
+"universal_ok_button" = "确认";
+"universal_close_button" = "关闭";
+"se_select_mosavi_title" = "摩斯";
+"se_select_mosavi_send_to_chat" = "转发给朋友";
+"se_select_chats_menu_select_from_contacts" = "从通讯录选择";
+"se_select_chats_menu_select_group_chats" = "从通讯录群聊选择";
+"se_multi_files_forward_text_one_by_one" = "逐条转发";
+"se_multi_files_forward_suffix_one_by_one" = "条消息";
+"se_single_chat_forward_link" = "链接";
+"se_max_file_share_limit_ios" = "每次最多只能分享 %@ 个文件。";
+"img_video_too_large_title_ios" = "文件大小超限";
+"img_video_too_large_content_ios" = "单个图片或视频大小超过上限。";
+"se_plain_text_not_supported" = "不支持直接分享纯文本内容。";

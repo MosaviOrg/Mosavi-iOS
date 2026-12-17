@@ -1,0 +1,5 @@
+// Copy this file to Local.xcconfig (git-ignored) and fill in your own values.
+
+DEVELOPMENT_TEAM = ABCDE12345
+APP_BUNDLE_IDENTIFIER = com.yourcompany.moss
+APP_GROUP_IDENTIFIER = group.com.yourcompany.moss

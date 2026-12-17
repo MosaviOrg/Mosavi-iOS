@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>apiKey</key>
+	<string></string>
+	<key>appStoreURL</key>
+	<string></string>
+	<key>baseDomain</key>
+	<string></string>
+	<key>clientKey</key>
+	<string></string>
+	<key>crowdinDistributionHash</key>
+	<string></string>
+	<key>encryptedFileSalt</key>
+	<string></string>
+	<key>messageVersionRulesDecryptKey</key>
+	<string></string>
+	<key>relayServiceServerPubkey</key>
+	<string></string>
+</dict>
+</plist>

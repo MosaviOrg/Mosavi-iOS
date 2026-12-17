@@ -1,0 +1,13 @@
+"universal_ok_button" = "確認";
+"universal_close_button" = "閉じる";
+"se_select_mosavi_title" = "Mosavi";
+"se_select_mosavi_send_to_chat" = "チャットに送信";
+"se_select_chats_menu_select_from_contacts" = "連絡先から選択";
+"se_select_chats_menu_select_group_chats" = "グループチャットを選択";
+"se_multi_files_forward_text_one_by_one" = "一件ずつ転送";
+"se_multi_files_forward_suffix_one_by_one" = "件メッセージ";
+"se_single_chat_forward_link" = "リンク";
+"se_max_file_share_limit_ios" = "一度に共有できるファイルは最大 %@ 個です。";
+"img_video_too_large_title_ios" = "ファイルサイズが大きすぎます。";
+"img_video_too_large_content_ios" = "画像または動画ファイルがサイズ制限を超えています。";
+"se_plain_text_not_supported" = "直接共有するプレーンテキストはサポートされていません。";

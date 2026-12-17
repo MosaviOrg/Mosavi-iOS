@@ -1,0 +1,14 @@
+// Shared identity settings for all targets.
+// The values below are placeholders. To build with your own Apple developer account,
+// copy Local.example.xcconfig to Local.xcconfig (git-ignored) and override them there.
+
+// Apple developer team ID used for signing.
+DEVELOPMENT_TEAM =
+
+// Bundle ID of the app; extensions and tests append their own suffix.
+APP_BUNDLE_IDENTIFIER = com.example.moss
+
+// App Group shared by the app and its extensions; also used for the Keychain access group.
+APP_GROUP_IDENTIFIER = group.com.example.moss
+
+#include? "Local.xcconfig"

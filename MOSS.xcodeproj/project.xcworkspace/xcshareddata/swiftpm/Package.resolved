@@ -1,0 +1,564 @@
+{
+  "originHash" : "2b74c26e80828b9c1d147c0fadcf15486388935269d5e6f7aa581cac6126739a",
+  "pins" : [
+    {
+      "identity" : "abseil-cpp-binary",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google/abseil-cpp-binary.git",
+      "state" : {
+        "revision" : "bbe8b69694d7873315fd3a4ad41efe043e1c07c5",
+        "version" : "1.2024072200.0"
+      }
+    },
+    {
+      "identity" : "alamofire",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Alamofire/Alamofire.git",
+      "state" : {
+        "revision" : "bda9ed57d72988a3a2ada33d824583541f86eac6",
+        "version" : "5.12.2"
+      }
+    },
+    {
+      "identity" : "alerttoast",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/AlertToast.git",
+      "state" : {
+        "revision" : "f8a61af3a296ae015535912b74cd101c513924bd",
+        "version" : "1.3.9-fork.master.1"
+      }
+    },
+    {
+      "identity" : "app-check",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google/app-check.git",
+      "state" : {
+        "revision" : "3e33dd27dd4c69bd81c7c81fe61d8ccf58846902",
+        "version" : "11.3.1"
+      }
+    },
+    {
+      "identity" : "baseapi",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/serhii-londar/BaseAPI.git",
+      "state" : {
+        "revision" : "f861b982abc38b75e2c5332e2e333a9da06bcf6a",
+        "version" : "0.2.2"
+      }
+    },
+    {
+      "identity" : "cocoalumberjack",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/CocoaLumberjack/CocoaLumberjack.git",
+      "state" : {
+        "revision" : "c5f2ed4d219866117e135cf648180dc7b66739d3",
+        "version" : "3.9.1"
+      }
+    },
+    {
+      "identity" : "combinecocoa",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/freak4pc/CombineCocoa.git",
+      "state" : {
+        "revision" : "7300c75ff9e072aa7fd0fccefcc88f74aae9bf56",
+        "version" : "0.4.1"
+      }
+    },
+    {
+      "identity" : "crowdin-mobile-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/crowdin-mobile-sdk-ios.git",
+      "state" : {
+        "revision" : "d9f276b5eb54b53b6391896bd0839af863cf2afb",
+        "version" : "1.16.1-fork.master.1"
+      }
+    },
+    {
+      "identity" : "cryptoswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/krzyzanowskim/CryptoSwift.git",
+      "state" : {
+        "revision" : "e45a26384239e028ec87fbcc788f513b67e10d8f",
+        "version" : "1.9.0"
+      }
+    },
+    {
+      "identity" : "cyltabbarcontroller",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/CYLTabBarController.git",
+      "state" : {
+        "revision" : "2e4c750638564c1b6c1b753526a36ddefe38424f",
+        "version" : "1.99.64-fork.master.1"
+      }
+    },
+    {
+      "identity" : "firebase-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/firebase/firebase-ios-sdk.git",
+      "state" : {
+        "revision" : "346daa9f46316aa372b35b317e18224acc2e9063",
+        "version" : "12.18.0"
+      }
+    },
+    {
+      "identity" : "fspagerview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/FSPagerView.git",
+      "state" : {
+        "revision" : "edac58c9efe9eebfe1b31c8066513484ddcabbd9",
+        "version" : "0.8.3-fork.master.1"
+      }
+    },
+    {
+      "identity" : "fwpopupview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/FWPopupView.git",
+      "state" : {
+        "revision" : "14a2122bf90c1ebbfeb67b722d4f77c7e377219b",
+        "version" : "0.1.1"
+      }
+    },
+    {
+      "identity" : "google-ads-on-device-conversion-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/google-ads-on-device-conversion-ios-sdk",
+      "state" : {
+        "revision" : "dc39082d8881109d35b94b1c122164c0e8d08a55",
+        "version" : "3.6.1"
+      }
+    },
+    {
+      "identity" : "googleappmeasurement",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google/GoogleAppMeasurement.git",
+      "state" : {
+        "revision" : "f04760d460296cc0fa430935a7be212e5bd67fc5",
+        "version" : "12.18.0"
+      }
+    },
+    {
+      "identity" : "googledatatransport",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google/GoogleDataTransport.git",
+      "state" : {
+        "revision" : "ba3358d3c3dbae8ef230b58a46b97ad65e84e974",
+        "version" : "10.1.1"
+      }
+    },
+    {
+      "identity" : "googleutilities",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google/GoogleUtilities.git",
+      "state" : {
+        "revision" : "9f183ae842be978784f2963a343682e0c46d8fb3",
+        "version" : "8.1.2"
+      }
+    },
+    {
+      "identity" : "grpc-binary",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google/grpc-binary.git",
+      "state" : {
+        "revision" : "75b31c842f664a0f46a2e590a570e370249fd8f6",
+        "version" : "1.69.1"
+      }
+    },
+    {
+      "identity" : "gtm-session-fetcher",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google/gtm-session-fetcher.git",
+      "state" : {
+        "revision" : "724a52eea6329b7e12d3ad8300d76ca9f3895fcc",
+        "version" : "5.3.1"
+      }
+    },
+    {
+      "identity" : "hxphotopicker",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/HXPhotoPicker.git",
+      "state" : {
+        "revision" : "d71be226109d1ac1b0ae7e6619964b3b8285dece",
+        "version" : "5.0.5-fork.master.1"
+      }
+    },
+    {
+      "identity" : "interop-ios-for-google-sdks",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google/interop-ios-for-google-sdks.git",
+      "state" : {
+        "revision" : "040d087ac2267d2ddd4cca36c757d1c6a05fdbfe",
+        "version" : "101.0.0"
+      }
+    },
+    {
+      "identity" : "isemojiview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/ISEmojiView.git",
+      "state" : {
+        "revision" : "75a95f6c20f74368106beecb688d55b7d1cb1698",
+        "version" : "0.3.5-fork.master.1"
+      }
+    },
+    {
+      "identity" : "kronos",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MobileNativeFoundation/Kronos.git",
+      "state" : {
+        "revision" : "1b2d25bb6aad7052559035906f9fd01bb71fe6ba",
+        "version" : "4.3.0"
+      }
+    },
+    {
+      "identity" : "ktvhttpcache",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/KTVHTTPCache.git",
+      "state" : {
+        "revision" : "f63fbe184f4ce802f78c110352972a7128b22294",
+        "version" : "3.2.0"
+      }
+    },
+    {
+      "identity" : "leealert",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/LEEAlert.git",
+      "state" : {
+        "revision" : "8268e81903dbcb1ec3ba4164579b71692928dfd5",
+        "version" : "1.8.2-fork.master.1"
+      }
+    },
+    {
+      "identity" : "leveldb",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/firebase/leveldb.git",
+      "state" : {
+        "revision" : "a0bc79961d7be727d258d33d5a6b2f1023270ba1",
+        "version" : "1.22.5"
+      }
+    },
+    {
+      "identity" : "libwebp-xcode",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SDWebImage/libwebp-Xcode.git",
+      "state" : {
+        "revision" : "2b5256c29ff4e20f2a0d5ee863b62b1a22144434",
+        "version" : "1.6.0"
+      }
+    },
+    {
+      "identity" : "logger-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/planetary-social/logger-ios",
+      "state" : {
+        "revision" : "d25fb7d95d76953b8bbbc2ce167b26914bc5264b",
+        "version" : "1.1.0"
+      }
+    },
+    {
+      "identity" : "lottie-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/airbnb/lottie-ios.git",
+      "state" : {
+        "revision" : "f4db77d7feacba0c2360b84a40c38a6ce8ff399d",
+        "version" : "4.6.1"
+      }
+    },
+    {
+      "identity" : "mjrefresh",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/CoderMJLee/MJRefresh.git",
+      "state" : {
+        "revision" : "535d39c86e592d73f8b8e75f9bf1eda62ca4a4ce",
+        "version" : "3.7.9"
+      }
+    },
+    {
+      "identity" : "mmkv",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Tencent/MMKV.git",
+      "state" : {
+        "revision" : "23d652c17e8c2023bb50f1c92e862a2304eaa2a2",
+        "version" : "2.4.0"
+      }
+    },
+    {
+      "identity" : "mossclientcore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/MossClientCore.git",
+      "state" : {
+        "revision" : "08e6921dc532bc1f3c9f9de98e9a827b7907a2fa",
+        "version" : "0.8.12"
+      }
+    },
+    {
+      "identity" : "mossclientui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/MossClientUI.git",
+      "state" : {
+        "revision" : "6afa36cb659384f78f8491e3a3bc3ad85090ecdb",
+        "version" : "0.3.6"
+      }
+    },
+    {
+      "identity" : "mosskit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/MossKit.git",
+      "state" : {
+        "revision" : "b45597e80168510c055fe491fc3c025c7d56d3ff",
+        "version" : "2.0.2"
+      }
+    },
+    {
+      "identity" : "mossnostrkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/MossNostrKit.git",
+      "state" : {
+        "revision" : "334e4d34403bcc398557a4d68f81a6d05bd1d328",
+        "version" : "0.3.2"
+      }
+    },
+    {
+      "identity" : "mosswebkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/MossWebKit.git",
+      "state" : {
+        "revision" : "389f70af3a2fb801b5baf8cd28535ac39b223e66",
+        "version" : "0.2.4"
+      }
+    },
+    {
+      "identity" : "moya",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Moya/Moya.git",
+      "state" : {
+        "revision" : "c263811c1f3dbf002be9bd83107f7cdc38992b26",
+        "version" : "15.0.3"
+      }
+    },
+    {
+      "identity" : "nanopb",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/firebase/nanopb.git",
+      "state" : {
+        "revision" : "b7e1104502eca3a213b46303391ca4d3bc8ddec1",
+        "version" : "2.30910.0"
+      }
+    },
+    {
+      "identity" : "nxnavigationextension",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/NXNavigationExtension.git",
+      "state" : {
+        "revision" : "fbe1aefa11b3c620b2ec6a1348deadc2bb011a97",
+        "version" : "4.2.7-mosavi.1"
+      }
+    },
+    {
+      "identity" : "photobrowser",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/JiongXing/PhotoBrowser.git",
+      "state" : {
+        "revision" : "55c16471d56aec3b1a3c1624828036c880d3e3fd",
+        "version" : "3.1.6"
+      }
+    },
+    {
+      "identity" : "promises",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google/promises.git",
+      "state" : {
+        "revision" : "f4a19a3c313dc2616c70bb49d29a799fb16be837",
+        "version" : "2.4.1"
+      }
+    },
+    {
+      "identity" : "reachability.swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ashleymills/Reachability.swift.git",
+      "state" : {
+        "revision" : "21d1dc412cfecbe6e34f1f4c4eb88d3f912654a6",
+        "version" : "5.2.4"
+      }
+    },
+    {
+      "identity" : "reactiveswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ReactiveCocoa/ReactiveSwift.git",
+      "state" : {
+        "revision" : "c43bae3dac73fdd3cb906bd5a1914686ca71ed3c",
+        "version" : "6.7.0"
+      }
+    },
+    {
+      "identity" : "rxswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ReactiveX/RxSwift.git",
+      "state" : {
+        "revision" : "132aea4f236ccadc51590b38af0357a331d51fa2",
+        "version" : "6.10.2"
+      }
+    },
+    {
+      "identity" : "scindexview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/SCIndexView.git",
+      "state" : {
+        "revision" : "e64907ea7e5326f5e410428cd9d6da2fa2d21132",
+        "version" : "2.2.4-fork.master.1"
+      }
+    },
+    {
+      "identity" : "sdwebimage",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SDWebImage/SDWebImage.git",
+      "state" : {
+        "revision" : "2de3a496eaf6df9a1312862adcfd54acd73c39c0",
+        "version" : "5.21.7"
+      }
+    },
+    {
+      "identity" : "sdwebimagewebpcoder",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SDWebImage/SDWebImageWebPCoder.git",
+      "state" : {
+        "revision" : "12d83edbcc795fb7b5c0c3cb74d739108d3357d2",
+        "version" : "0.15.0"
+      }
+    },
+    {
+      "identity" : "secp256k1.swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GigaBitcoin/secp256k1.swift",
+      "state" : {
+        "revision" : "e2f4de7caec61e971081d44e73ea6ef20359743b",
+        "version" : "0.19.0"
+      }
+    },
+    {
+      "identity" : "sheetviewcontroller",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/SheetViewController.git",
+      "state" : {
+        "revision" : "a28acb1fbe8fb680f245761e27c4cf86779f7343",
+        "version" : "0.1.0"
+      }
+    },
+    {
+      "identity" : "snapkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SnapKit/SnapKit.git",
+      "state" : {
+        "revision" : "2842e6e84e82eb9a8dac0100ca90d9444b0307f4",
+        "version" : "5.7.1"
+      }
+    },
+    {
+      "identity" : "sqlcipher",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Tencent/sqlcipher",
+      "state" : {
+        "revision" : "5d8825c22feedb421ad6f9ecfc1399460e10d299",
+        "version" : "1.4.7"
+      }
+    },
+    {
+      "identity" : "stream-core-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GetStream/stream-core-swift.git",
+      "state" : {
+        "revision" : "9bb868268e4a4379508e197197610c3dfda47af2",
+        "version" : "0.11.0"
+      }
+    },
+    {
+      "identity" : "stream-video-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GetStream/stream-video-swift.git",
+      "state" : {
+        "revision" : "83f215d4c687525746746d01bab37aac4841c618",
+        "version" : "1.55.0"
+      }
+    },
+    {
+      "identity" : "stream-video-swift-webrtc",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GetStream/stream-video-swift-webrtc.git",
+      "state" : {
+        "revision" : "b794b7c9b44b3dfedc2b122e904b1ddb4cca6a25",
+        "version" : "145.25.0"
+      }
+    },
+    {
+      "identity" : "swift-collections",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-collections.git",
+      "state" : {
+        "revision" : "8c0c0a8b49e080e54e5e328cc552821ff07cd341",
+        "version" : "1.2.1"
+      }
+    },
+    {
+      "identity" : "swift-log",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-log",
+      "state" : {
+        "revision" : "5073617dac96330a486245e4c0179cb0a6fd2256",
+        "version" : "1.12.0"
+      }
+    },
+    {
+      "identity" : "swift-protobuf",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-protobuf.git",
+      "state" : {
+        "revision" : "55d7a1cc5666b85c13464aea1c4b4a90feccb4c8",
+        "version" : "1.38.1"
+      }
+    },
+    {
+      "identity" : "swiftlintplugins",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SimplyDanny/SwiftLintPlugins",
+      "state" : {
+        "revision" : "ef7d692fc6706e8f5628e26bcafaefa445c58a97",
+        "version" : "0.65.1"
+      }
+    },
+    {
+      "identity" : "tocropviewcontroller",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/TimOliver/TOCropViewController.git",
+      "state" : {
+        "revision" : "9782ecf30b5d16dfc95c89c939180adf457a2e82",
+        "version" : "3.2.0"
+      }
+    },
+    {
+      "identity" : "uitextview-placeholder",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/devxoul/UITextView-Placeholder.git",
+      "state" : {
+        "revision" : "1844585d189f4c753b9bfc1e6a617baa34c66439",
+        "version" : "1.5.0"
+      }
+    },
+    {
+      "identity" : "wcdb",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Tencent/wcdb",
+      "state" : {
+        "revision" : "df808591b9f9a9ab42156006819c3550d5af13a3",
+        "version" : "2.1.16"
+      }
+    },
+    {
+      "identity" : "yytext",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MosaviOrg/YYText.git",
+      "state" : {
+        "revision" : "52dd3ee61a552142ff209152ae6a772d6cd27925",
+        "version" : "0.1.1"
+      }
+    }
+  ],
+  "version" : 3
+}

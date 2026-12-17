@@ -1,0 +1,12 @@
+/* 
+  InfoPlist.strings
+  MOSS
+*/
+
+"NSCameraUsageDescription"="写真や動画を撮影する為にアクセス許可が必要";
+
+"NSPhotoLibraryUsageDescription"="写真や動画を端末からアップロードまたは端末にダウンロードするため";
+
+"NSPhotoLibraryAddUsageDescription"="写真や動画を端末の写真ライブラリに保存するために使用します";
+
+"NSMicrophoneUsageDescription"="マイクアクセス許可後、録画の最中に録音も可能となります";

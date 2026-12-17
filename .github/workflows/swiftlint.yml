@@ -1,0 +1,53 @@
+name: SwiftLint
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: swiftlint-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  swiftlint:
+    runs-on: macos-15
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Reject local machine paths
+        run: |
+          if git grep -nIE '(/Users/|/home/)[A-Za-z0-9._-]+/|[A-Za-z]:\\Users\\' -- .; then
+            echo "::error::Local machine paths (home directories) must not be committed."
+            exit 1
+          fi
+
+      - name: Install SwiftLint
+        run: |
+          SWIFTLINT_VERSION="$(jq -er '.pins[] | select(.identity == "swiftlintplugins") | .state.version' MOSS.xcworkspace/xcshareddata/swiftpm/Package.resolved)"
+          SWIFTLINT_PLUGIN_REVISION="$(jq -er '.pins[] | select(.identity == "swiftlintplugins") | .state.revision' MOSS.xcworkspace/xcshareddata/swiftpm/Package.resolved)"
+          curl --fail --location --silent --show-error \
+            "https://raw.githubusercontent.com/SimplyDanny/SwiftLintPlugins/${SWIFTLINT_PLUGIN_REVISION}/Package.swift" \
+            --output "${RUNNER_TEMP}/SwiftLintPlugins.Package.swift"
+          SWIFTLINT_CHECKSUM="$(sed -nE 's/.*checksum: "([0-9a-f]+)".*/\1/p' "${RUNNER_TEMP}/SwiftLintPlugins.Package.swift")"
+          test -n "${SWIFTLINT_CHECKSUM}"
+          curl --fail --location --silent --show-error \
+            "https://github.com/realm/SwiftLint/releases/download/${SWIFTLINT_VERSION}/SwiftLintBinary.artifactbundle.zip" \
+            --output "${RUNNER_TEMP}/SwiftLintBinary.artifactbundle.zip"
+          test "$(swift package compute-checksum "${RUNNER_TEMP}/SwiftLintBinary.artifactbundle.zip")" = "${SWIFTLINT_CHECKSUM}"
+          ditto -x -k \
+            "${RUNNER_TEMP}/SwiftLintBinary.artifactbundle.zip" \
+            "${RUNNER_TEMP}"
+          echo "${RUNNER_TEMP}/SwiftLintBinary.artifactbundle/macos" >> "${GITHUB_PATH}"
+
+      - name: SwiftLint
+        run: |
+          swiftlint version
+          swiftlint lint --strict --quiet --no-cache --reporter github-actions-logging

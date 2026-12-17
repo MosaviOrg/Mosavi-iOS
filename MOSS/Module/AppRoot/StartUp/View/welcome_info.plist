@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>lottie_name</key>
+		<string>welcome_1</string>
+		<key>image_name</key>
+		<string>welcome_image_0</string>
+		<key>title_key</key>
+		<string>landing_page_1_title</string>
+		<key>desc_key</key>
+		<string>landing_page_1_description</string>
+	</dict>
+	<dict>
+		<key>lottie_name</key>
+		<string>welcome_2</string>
+		<key>image_name</key>
+		<string>welcome_image_1</string>
+		<key>title_key</key>
+		<string>landing_page_2_title</string>
+		<key>desc_key</key>
+		<string>landing_page_2_description</string>
+	</dict>
+	<dict>
+		<key>lottie_name</key>
+		<string>welcome_3</string>
+		<key>image_name</key>
+		<string>welcome_image_2</string>
+		<key>title_key</key>
+		<string>landing_page_3_title</string>
+		<key>desc_key</key>
+		<string>landing_page_3_description</string>
+	</dict>
+	<dict>
+		<key>lottie_name</key>
+		<string>welcome_4</string>
+		<key>image_name</key>
+		<string>welcome_image_3</string>
+		<key>title_key</key>
+		<string>landing_page_4_title</string>
+		<key>desc_key</key>
+		<string>landing_page_4_description</string>
+	</dict>
+</array>
+</plist>

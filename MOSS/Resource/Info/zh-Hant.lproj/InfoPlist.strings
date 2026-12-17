@@ -1,0 +1,12 @@
+/* 
+  InfoPlist.strings
+  MOSS
+*/
+
+"NSCameraUsageDescription"="啟用後可以拍照或錄製視頻添加到帖子及聊天中，或者在視頻聊天中讓對方看到自己。";
+
+"NSPhotoLibraryUsageDescription"="啟用後可以從相冊上傳包含圖片、視頻內容的帖子與消息";
+
+"NSPhotoLibraryAddUsageDescription"="啟用後可以將圖片和影片儲存到系統相簿";
+
+"NSMicrophoneUsageDescription"="啟用後可以在錄製視頻時同時錄製聲音，或者在語音與視頻聊天中與對方對話。";
