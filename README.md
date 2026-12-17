@@ -81,7 +81,7 @@ MOSS/
 ## Dependencies
 
 - All direct dependencies are managed by Swift Package Manager; CocoaPods is no longer used.
-- The app does not include analytics, crash reporting or in-app debugging tools.
+- This repository is the source of the native iOS app (1.9.x). It links no analytics or crash-reporting SDK and contains no in-app debugging tools. `GoogleAppMeasurement` and `google-ads-on-device-conversion-ios-sdk` appear in `Package.resolved` only because the Firebase package declares them; they are not linked (the app links only `FirebaseCore` and `FirebaseMessaging`, for push notifications). The current Mosavi app (2.0) sends usage statistics and crash reports as described in its privacy policy.
 - Business SDKs and runtime dependencies are all managed by Swift Package Manager, including `MossWebKit`, `MossKit`, `MossClientCore`, `MossClientUI`, `MossNostrKit`, `CYLTabBarController`, `FSPagerView`, `SCIndexView` and `LEEAlert`.
 - `SwiftLintBuildToolPlugin` is also integrated through Swift Package Manager and does not need to be installed through Homebrew.
 - First-party SDKs and forked dependencies use repositories under `MosaviOrg`. Exact versions and branches are defined by `project.pbxproj` and `Package.resolved`.
