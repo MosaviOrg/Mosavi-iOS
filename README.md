@@ -14,7 +14,7 @@ The Mosavi iOS client, built on the Nostr protocol. It provides DMs, group chats
 
 All dependencies are managed by Swift Package Manager; there is no need to run `pod install`.
 
-MossKit, MossClientCore, MossClientUI and MossWebKit are pinned to the `MosaviOrg` remote tags `2.0.0`, `0.8.0`, `0.3.0` and `0.2.0` respectively, and MossNostrKit requires `0.3.0` or a later `0.x` release. After cloning, open `MOSS.xcworkspace` directly; no local SDK repositories are required. For dependency constraints and local debugging, see [Componentization](./docs/Componentization.README.md).
+MossKit, MossClientCore, MossClientUI and MossWebKit are pinned to the `MosaviOrg` remote tags `2.0.2`, `0.8.12`, `0.3.6` and `0.2.4` respectively, and MossNostrKit requires `0.3.2` or a later `0.x` release (resolved to `0.3.2` in `Package.resolved`). After cloning, open `MOSS.xcworkspace` directly; no local SDK repositories are required. For dependency constraints and local debugging, see [Componentization](./docs/Componentization.README.md).
 
 Prepare the app configuration before building:
 
